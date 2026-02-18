@@ -1,0 +1,37 @@
+/* Container fills the entire viewport */
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+   /* avoids unwanted scrollbars */
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+}
+
+/* Collage scales with screen size */
+.collage {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  
+  
+}
+
+/* Each row adapts to available space */
+.row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex: 1;
+}
+
+/* Images scale proportionally */
+.row img {
+  width: 30%;          /* scales with row */
+  min-width: 500px;    /* never smaller than 300px */
+  max-width: 500px;    /* never bigger than 500px */
+  max-height: 80%;
+  object-fit: contain;
+  margin: 0 10px 10px 0;      /* horizontal spacing */
+}
